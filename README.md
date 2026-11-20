@@ -2,7 +2,7 @@
 
 AI can write software faster than a person can review it. Every change still leaves someone responsible for what happens when it runs. How can that person know which promises the software will keep?
 
-**Promptend is a verification research company. Our mission is to make guarantees about AI-generated work practical and automate the checks behind them.** We’re starting with software, where a broken promise has clear consequences.
+**Promptend is a verification research company. Our mission is to make AI-generated work come with guarantees that people can understand and machines can verify automatically.** We’re starting with software, where a broken promise has clear consequences.
 
 ## Start with a promise
 
