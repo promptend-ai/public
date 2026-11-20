@@ -1,19 +1,25 @@
 # The Promptend Manifesto
 
-AI can write software faster than a person can review it. Every change still leaves someone responsible for what happens when it runs. How can that person know which promises the software will keep?
+AI can hand us a piece of software before we have had a chance to ask what kind of world it will create. Who gets access? Who bears the cost when something fails? What should a person be able to count on?
 
-**Promptend is a verification research company. Our mission is to make AI-generated work come with guarantees that people can understand and machines can verify automatically.** We’re starting with software, where a broken promise has clear consequences.
+## Verification is a social process
 
-## Start with a promise
+One person notices what the system does. Another knows what that behavior means to the people who depend on it. Someone else asks what happens when the conditions change. We compare observations, challenge one another’s explanations, and build an understanding that others can examine for themselves.
 
-A customer should be charged once, even if a request arrives twice. A person should only see records they have permission to access. Before we can verify either promise, we have to state it precisely enough that someone can point to a case where it would fail.
+Take a payment. An engineer sees that a request can be retried. A support specialist remembers a customer who was charged twice. A teammate asks what makes two requests the same purchase. Each person knows something the others need. Together, they can say what the system should guarantee and look for evidence that it does.
 
-## Show the evidence
+Understanding is where a guarantee begins. It lets us say what we are promising, whom the promise protects, and under which conditions it holds.
 
-A guarantee is useful when you can see what was checked, which cases it covers, and what assumptions it depends on. When a claim fails, a concrete counterexample gives the team somewhere to start. When the evidence is incomplete, the open question should stay visible.
+## Help people understand the work sooner
 
-## Make the check repeatable
+Promptend is a verification research company. We are starting with software and asking how quickly people can go from receiving AI-generated work to understanding it well enough to make a guarantee about it. That means making behavior visible, giving people evidence they can compare, and making it easier to see where their expectations differ. When people can reach a shared understanding sooner, they can establish guarantees sooner.
 
-People decide what the system owes its users and which risks they are willing to take. We want the work of checking those decisions to run automatically as the software changes. A team should be able to revisit a guarantee months later and see whether it still holds.
+## Give machines a way to check what we understand
+
+A promise like “charge the customer once per purchase” describes a small part of the world we want software to create. When we make the promise, its meaning, and its assumptions precise, a machine can use that description to check whether the promise still holds as the software changes.
+
+A failed check gives people a new observation to consider together. It might reveal a bug, a rule that needs clarification, or an assumption the team had never discussed. The next check can carry what they learned forward.
+
+**Our mission is to make AI-generated work come with guarantees that people can understand and machines can verify automatically.**
 
 [Learn more about Promptend](https://promptend.ai)
